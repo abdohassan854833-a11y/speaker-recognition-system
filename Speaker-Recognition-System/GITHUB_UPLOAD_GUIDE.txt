@@ -1,0 +1,14 @@
+GITHUB UPLOAD QUICK GUIDE
+
+1. Extract Speaker-Recognition-System.zip.
+2. Open https://github.com and sign in.
+3. Click the + menu, then New repository.
+4. Name it Speaker-Recognition-System.
+5. Choose Public if you want everyone to see it, or Private otherwise.
+6. Create the repository. Do not initialize it with another README because this folder already has one.
+7. On the new repository page, choose Add file > Upload files.
+8. Drag the CONTENTS of the extracted Speaker-Recognition-System folder into the upload area.
+9. Wait for uploads to finish, write a commit message such as "Add speaker recognition project", then click Commit changes.
+10. Open the README on GitHub and confirm it displays correctly.
+
+Before making the repository public, check that you have permission to publish the dataset and any audio. The original audio dataset is not included in this package.
