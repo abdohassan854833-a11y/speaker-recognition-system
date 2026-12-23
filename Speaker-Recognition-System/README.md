@@ -78,9 +78,3 @@ The supplied serialized model and preprocessing files are included so the projec
 4. `train_models.py`
 
 The preprocessing and feature-extraction scripts expect the original dataset folder described above.
-
-## Notes
-
-- Keep credentials and private configuration out of the repository.
-- Only publish audio data you own or are licensed to redistribute.
-- Pickle/joblib files should only be loaded from sources you trust.
